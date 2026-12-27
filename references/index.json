@@ -1,0 +1,2737 @@
+[
+{
+"id": "sale-01",
+"family": "sale",
+"use": "discount or sale, clothing, shop offer",
+"w": 1200,
+"h": 1200,
+"ratio": "square",
+"lang": "bn",
+"fidelity": "high",
+"photos": [],
+"baked_text": false,
+"images": [],
+"texts": [
+{
+"i": 0,
+"text": "LOGO",
+"box": [
+525,
+242,
+150,
+28
+],
+"px": 28,
+"font": "Anek Latin",
+"color": "#0F5B46",
+"align": "middle"
+},
+{
+"i": 1,
+"text": "শুধু এই সপ্তাহে",
+"box": [
+210,
+331,
+780,
+64
+],
+"px": 64,
+"font": "Anek Bangla",
+"color": "#0F5B46",
+"align": "middle"
+},
+{
+"i": 2,
+"text": "৪০%",
+"box": [
+200,
+402,
+800,
+360
+],
+"px": 360,
+"font": "Anek Bangla",
+"color": "#C4202F",
+"align": "middle"
+},
+{
+"i": 3,
+"text": "ছাড়, সব পাঞ্জাবি ও শাড়িতে",
+"box": [
+205,
+752,
+790,
+60
+],
+"px": 60,
+"font": "Anek Bangla",
+"color": "#2A1512",
+"align": "middle"
+},
+{
+"i": 4,
+"text": "অর্ডার করুন: 01XXX-XXXXXX",
+"box": [
+190,
+893,
+820,
+46
+],
+"px": 46,
+"font": "Anek Bangla",
+"color": "#FBF4E6",
+"align": "middle"
+}
+],
+"fonts": [
+"Anek Bangla",
+"Anek Latin"
+],
+"colors": [
+"#C4202F",
+"#FBF4E6",
+"#0F5B46",
+"#3A0610",
+"#2A1512"
+],
+"source": "original"
+},
+{
+"id": "sale-02",
+"family": "sale",
+"use": "single price offer, price drop, flash deal",
+"w": 1200,
+"h": 628,
+"ratio": "landscape",
+"lang": "bn",
+"fidelity": "high",
+"photos": [],
+"baked_text": false,
+"images": [],
+"texts": [
+{
+"i": 0,
+"text": "আগের দাম ১২০০৳",
+"box": [
+733,
+207,
+370,
+44
+],
+"px": 44,
+"font": "Anek Bangla",
+"color": "#C9C6BE",
+"align": "middle"
+},
+{
+"i": 1,
+"text": "৮৫০৳",
+"box": [
+743,
+281,
+390,
+144
+],
+"px": 144,
+"font": "Anek Bangla",
+"color": "#FFC72C",
+"align": "middle"
+},
+{
+"i": 2,
+"text": "আজ রাত ১২টা পর্যন্ত",
+"box": [
+775,
+443,
+370,
+36
+],
+"px": 36,
+"font": "Anek Bangla",
+"color": "#FFFFFF",
+"align": "middle"
+},
+{
+"i": 3,
+"text": "LOGO",
+"box": [
+74,
+63,
+140,
+28
+],
+"px": 28,
+"font": "Anek Latin",
+"color": "#1B1B1F",
+"align": "middle"
+},
+{
+"i": 4,
+"text": "আজকের দাম\nকাল থাকবে না",
+"box": [
+64,
+159,
+540,
+183
+],
+"px": 84,
+"font": "Anek Bangla",
+"color": "#1B1B1F",
+"align": "start"
+},
+{
+"i": 5,
+"text": "পণ্যের নাম লিখুন এখানে",
+"box": [
+64,
+392,
+490,
+40
+],
+"px": 40,
+"font": "Hind Siliguri",
+"color": "#1B1B1F",
+"align": "start"
+},
+{
+"i": 6,
+"text": "এখনই অর্ডার করুন",
+"box": [
+94,
+502,
+370,
+42
+],
+"px": 42,
+"font": "Anek Bangla",
+"color": "#FFFFFF",
+"align": "middle"
+}
+],
+"fonts": [
+"Anek Bangla",
+"Anek Latin",
+"Hind Siliguri"
+],
+"colors": [
+"#6B4A00",
+"#FFC72C",
+"#FFB400",
+"#D5281E",
+"#1B1B1F",
+"#C9C6BE",
+"#FFFFFF"
+],
+"source": "original"
+},
+{
+"id": "price-01",
+"family": "price",
+"use": "price list, daily rate, grocery, service charges",
+"w": 1200,
+"h": 1200,
+"ratio": "square",
+"lang": "bn",
+"fidelity": "high",
+"photos": [],
+"baked_text": false,
+"images": [],
+"texts": [
+{
+"i": 0,
+"text": "আজকের বাজার দর",
+"box": [
+250,
+128,
+820,
+98
+],
+"px": 98,
+"font": "Atma",
+"color": "#1F3C88",
+"align": "middle"
+},
+{
+"i": 1,
+"text": "তারিখ: ২৫ জুলাই",
+"box": [
+410,
+244,
+500,
+40
+],
+"px": 40,
+"font": "Atma",
+"color": "#D8342B",
+"align": "middle"
+},
+{
+"i": 2,
+"text": "দেশি পেঁয়াজ, ১ কেজি",
+"box": [
+256,
+342,
+470,
+52
+],
+"px": 52,
+"font": "Atma",
+"color": "#22252E",
+"align": "start"
+},
+{
+"i": 3,
+"text": "৭০৳",
+"box": [
+900,
+338,
+150,
+58
+],
+"px": 58,
+"font": "Atma",
+"color": "#1F3C88",
+"align": "end"
+},
+{
+"i": 4,
+"text": "মসুর ডাল, ১ কেজি",
+"box": [
+256,
+440,
+470,
+52
+],
+"px": 52,
+"font": "Atma",
+"color": "#22252E",
+"align": "start"
+},
+{
+"i": 5,
+"text": "১৪০৳",
+"box": [
+900,
+436,
+150,
+58
+],
+"px": 58,
+"font": "Atma",
+"color": "#1F3C88",
+"align": "end"
+},
+{
+"i": 6,
+"text": "সয়াবিন তেল, ১ লিটার",
+"box": [
+256,
+538,
+470,
+52
+],
+"px": 52,
+"font": "Atma",
+"color": "#22252E",
+"align": "start"
+},
+{
+"i": 7,
+"text": "১৭৫৳",
+"box": [
+900,
+534,
+150,
+58
+],
+"px": 58,
+"font": "Atma",
+"color": "#1F3C88",
+"align": "end"
+},
+{
+"i": 8,
+"text": "ফার্মের ডিম, ১ ডজন",
+"box": [
+256,
+636,
+470,
+52
+],
+"px": 52,
+"font": "Atma",
+"color": "#22252E",
+"align": "start"
+},
+{
+"i": 9,
+"text": "১৩৫৳",
+"box": [
+900,
+632,
+150,
+58
+],
+"px": 58,
+"font": "Atma",
+"color": "#1F3C88",
+"align": "end"
+},
+{
+"i": 10,
+"text": "মিনিকেট চাল, ৫ কেজি",
+"box": [
+256,
+734,
+470,
+52
+],
+"px": 52,
+"font": "Atma",
+"color": "#22252E",
+"align": "start"
+},
+{
+"i": 11,
+"text": "৩৯০৳",
+"box": [
+900,
+730,
+150,
+58
+],
+"px": 58,
+"font": "Atma",
+"color": "#1F3C88",
+"align": "end"
+},
+{
+"i": 12,
+"text": "চিনি, ১ কেজি",
+"box": [
+256,
+832,
+470,
+52
+],
+"px": 52,
+"font": "Atma",
+"color": "#22252E",
+"align": "start"
+},
+{
+"i": 13,
+"text": "১২০৳",
+"box": [
+900,
+828,
+150,
+58
+],
+"px": 58,
+"font": "Atma",
+"color": "#1F3C88",
+"align": "end"
+},
+{
+"i": 14,
+"text": "দোকানের নাম",
+"box": [
+256,
+970,
+400,
+50
+],
+"px": 50,
+"font": "Atma",
+"color": "#D8342B",
+"align": "start"
+},
+{
+"i": 15,
+"text": "01XXX-XXXXXX",
+"box": [
+680,
+975,
+370,
+44
+],
+"px": 44,
+"font": "Atma",
+"color": "#D8342B",
+"align": "end"
+},
+{
+"i": 16,
+"text": "ঠিকানা ও সময় লিখুন এখানে",
+"box": [
+256,
+1037,
+780,
+34
+],
+"px": 34,
+"font": "Atma",
+"color": "#4A4E5A",
+"align": "start"
+}
+],
+"fonts": [
+"Atma"
+],
+"colors": [
+"#2B1A08",
+"#B9763A",
+"#8F5423",
+"#FCFAF0",
+"#A9C3E6",
+"#E58A8A",
+"#F1D67A",
+"#1F3C88",
+"#D8342B",
+"#22252E",
+"#4A4E5A"
+],
+"source": "original"
+},
+{
+"id": "menu-01",
+"family": "menu",
+"use": "restaurant menu, set menu, iftar, catering",
+"w": 1080,
+"h": 1350,
+"ratio": "portrait",
+"lang": "bn",
+"fidelity": "high",
+"photos": [],
+"baked_text": false,
+"images": [
+{
+"n": 0,
+"name": "Food photo",
+"kind": "photo",
+"box": [
+250,
+-140,
+900,
+900
+]
+}
+],
+"texts": [
+{
+"i": 0,
+"text": "LOGO",
+"box": [
+66,
+67,
+140,
+28
+],
+"px": 28,
+"font": "Anek Latin",
+"color": "#F7F1DF",
+"align": "middle"
+},
+{
+"i": 1,
+"text": "দুপুরের খাবার",
+"box": [
+56,
+671,
+520,
+84
+],
+"px": 84,
+"font": "Anek Bangla",
+"color": "#FFFFFF",
+"align": "start"
+},
+{
+"i": 2,
+"text": "বেলা ১২টা থেকে ৪টা",
+"box": [
+56,
+777,
+510,
+44
+],
+"px": 44,
+"font": "Anek Bangla",
+"color": "#FFE9DF",
+"align": "start"
+},
+{
+"i": 3,
+"text": "কাচ্চি বিরিয়ানি",
+"box": [
+56,
+896,
+620,
+52
+],
+"px": 52,
+"font": "Anek Bangla",
+"color": "#F7F1DF",
+"align": "start"
+},
+{
+"i": 4,
+"text": "২৮০৳",
+"box": [
+794,
+893,
+230,
+56
+],
+"px": 56,
+"font": "Anek Bangla",
+"color": "#F6C445",
+"align": "end"
+},
+{
+"i": 5,
+"text": "চিকেন তেহারি",
+"box": [
+56,
+980,
+620,
+52
+],
+"px": 52,
+"font": "Anek Bangla",
+"color": "#F7F1DF",
+"align": "start"
+},
+{
+"i": 6,
+"text": "১৮০৳",
+"box": [
+794,
+977,
+230,
+56
+],
+"px": 56,
+"font": "Anek Bangla",
+"color": "#F6C445",
+"align": "end"
+},
+{
+"i": 7,
+"text": "ভাত, ডাল ও মুরগি",
+"box": [
+56,
+1064,
+620,
+52
+],
+"px": 52,
+"font": "Anek Bangla",
+"color": "#F7F1DF",
+"align": "start"
+},
+{
+"i": 8,
+"text": "১৫০৳",
+"box": [
+794,
+1061,
+230,
+56
+],
+"px": 56,
+"font": "Anek Bangla",
+"color": "#F6C445",
+"align": "end"
+},
+{
+"i": 9,
+"text": "বোরহানি",
+"box": [
+56,
+1148,
+620,
+52
+],
+"px": 52,
+"font": "Anek Bangla",
+"color": "#F7F1DF",
+"align": "start"
+},
+{
+"i": 10,
+"text": "৫০৳",
+"box": [
+794,
+1145,
+230,
+56
+],
+"px": 56,
+"font": "Anek Bangla",
+"color": "#F6C445",
+"align": "end"
+},
+{
+"i": 11,
+"text": "হোম ডেলিভারি: 01XXX-XXXXXX",
+"box": [
+56,
+1262,
+960,
+42
+],
+"px": 42,
+"font": "Anek Bangla",
+"color": "#F7F1DF",
+"align": "start"
+}
+],
+"fonts": [
+"Anek Bangla",
+"Anek Latin"
+],
+"colors": [
+"#16352C",
+"#1E463A",
+"#0B1F19",
+"#FBFBF6",
+"#1F4FA3",
+"#F7F1DF",
+"#E4572E",
+"#FFFFFF",
+"#FFE9DF",
+"#F6C445"
+],
+"source": "original"
+},
+{
+"id": "package-01",
+"family": "package",
+"use": "internet package, subscription plans, tiered pricing",
+"w": 1200,
+"h": 1200,
+"ratio": "square",
+"lang": "bn",
+"fidelity": "high",
+"photos": [],
+"baked_text": false,
+"images": [],
+"texts": [
+{
+"i": 0,
+"text": "LOGO",
+"box": [
+70,
+71,
+150,
+28
+],
+"px": 28,
+"font": "Anek Latin",
+"color": "#0C1B4A",
+"align": "middle"
+},
+{
+"i": 1,
+"text": "যত দরকার,\nতত স্পিড",
+"box": [
+60,
+139,
+640,
+220
+],
+"px": 104,
+"font": "Anek Bangla",
+"color": "#0C1B4A",
+"align": "start"
+},
+{
+"i": 2,
+"text": "মাসিক ইন্টারনেট প্যাকেজ",
+"box": [
+60,
+386,
+520,
+42
+],
+"px": 42,
+"font": "Anek Bangla",
+"color": "#1747C8",
+"align": "start"
+},
+{
+"i": 3,
+"text": "১০",
+"box": [
+68,
+737,
+236,
+116
+],
+"px": 116,
+"font": "Anek Bangla",
+"color": "#FFFFFF",
+"align": "middle"
+},
+{
+"i": 4,
+"text": "Mbps",
+"box": [
+86,
+847,
+200,
+36
+],
+"px": 36,
+"font": "Anek Latin",
+"color": "#FFFFFF",
+"align": "middle"
+},
+{
+"i": 5,
+"text": "৫০০৳",
+"box": [
+84,
+953,
+204,
+54
+],
+"px": 54,
+"font": "Anek Bangla",
+"color": "#0C1B4A",
+"align": "middle"
+},
+{
+"i": 6,
+"text": "২০",
+"box": [
+344,
+647,
+236,
+116
+],
+"px": 116,
+"font": "Anek Bangla",
+"color": "#FFFFFF",
+"align": "middle"
+},
+{
+"i": 7,
+"text": "Mbps",
+"box": [
+362,
+757,
+200,
+36
+],
+"px": 36,
+"font": "Anek Latin",
+"color": "#FFFFFF",
+"align": "middle"
+},
+{
+"i": 8,
+"text": "৮০০৳",
+"box": [
+360,
+953,
+204,
+54
+],
+"px": 54,
+"font": "Anek Bangla",
+"color": "#0C1B4A",
+"align": "middle"
+},
+{
+"i": 9,
+"text": "৪০",
+"box": [
+620,
+537,
+236,
+116
+],
+"px": 116,
+"font": "Anek Bangla",
+"color": "#FFFFFF",
+"align": "middle"
+},
+{
+"i": 10,
+"text": "Mbps",
+"box": [
+638,
+647,
+200,
+36
+],
+"px": 36,
+"font": "Anek Latin",
+"color": "#FFFFFF",
+"align": "middle"
+},
+{
+"i": 11,
+"text": "১২০০৳",
+"box": [
+636,
+953,
+204,
+54
+],
+"px": 54,
+"font": "Anek Bangla",
+"color": "#C23F00",
+"align": "middle"
+},
+{
+"i": 12,
+"text": "১০০",
+"box": [
+896,
+377,
+236,
+116
+],
+"px": 116,
+"font": "Anek Bangla",
+"color": "#FFFFFF",
+"align": "middle"
+},
+{
+"i": 13,
+"text": "Mbps",
+"box": [
+914,
+487,
+200,
+36
+],
+"px": 36,
+"font": "Anek Latin",
+"color": "#FFFFFF",
+"align": "middle"
+},
+{
+"i": 14,
+"text": "২০০০৳",
+"box": [
+912,
+953,
+204,
+54
+],
+"px": 54,
+"font": "Anek Bangla",
+"color": "#0C1B4A",
+"align": "middle"
+},
+{
+"i": 15,
+"text": "সংযোগ নিতে কল করুন",
+"box": [
+60,
+1101,
+560,
+46
+],
+"px": 46,
+"font": "Anek Bangla",
+"color": "#FFFFFF",
+"align": "start"
+},
+{
+"i": 16,
+"text": "01XXX-XXXXXX",
+"box": [
+660,
+1095,
+480,
+56
+],
+"px": 56,
+"font": "Anek Bangla",
+"color": "#FFD45C",
+"align": "end"
+}
+],
+"fonts": [
+"Anek Bangla",
+"Anek Latin"
+],
+"colors": [
+"#DCE8FB",
+"#B9CDEF",
+"#0C1B4A",
+"#1747C8",
+"#FFFFFF",
+"#FF6B1A",
+"#C23F00",
+"#FFD45C"
+],
+"source": "original"
+},
+{
+"id": "product-01",
+"family": "product",
+"use": "single product with price: honey, oil, spice, cosmetics",
+"w": 1200,
+"h": 1200,
+"ratio": "square",
+"lang": "bn",
+"fidelity": "high",
+"photos": [],
+"baked_text": false,
+"images": [
+{
+"n": 0,
+"name": "Product",
+"kind": "cutout",
+"box": [
+545,
+385,
+500,
+650
+]
+}
+],
+"texts": [
+{
+"i": 0,
+"text": "LOGO",
+"box": [
+74,
+65,
+150,
+28
+],
+"px": 28,
+"font": "Anek Latin",
+"color": "#3A1A08",
+"align": "middle"
+},
+{
+"i": 1,
+"text": "সরিষা ফুলের\nখাঁটি মধু",
+"box": [
+64,
+161,
+780,
+265
+],
+"px": 126,
+"font": "Anek Bangla",
+"color": "#3A1A08",
+"align": "start"
+},
+{
+"i": 2,
+"text": "সরাসরি খামার থেকে,\nকোনো মিশ্রণ নেই",
+"box": [
+64,
+469,
+470,
+103
+],
+"px": 44,
+"font": "Hind Siliguri",
+"color": "#3A1A08",
+"align": "start"
+},
+{
+"i": 3,
+"text": "৫০০ গ্রাম",
+"box": [
+175,
+707,
+230,
+44
+],
+"px": 44,
+"font": "Anek Bangla",
+"color": "#FFE9A8",
+"align": "middle"
+},
+{
+"i": 4,
+"text": "৪৫০৳",
+"box": [
+155,
+762,
+270,
+100
+],
+"px": 100,
+"font": "Anek Bangla",
+"color": "#FFFFFF",
+"align": "middle"
+},
+{
+"i": 5,
+"text": "অর্ডার: 01XXX-XXXXXX",
+"box": [
+64,
+1077,
+640,
+56
+],
+"px": 56,
+"font": "Anek Bangla",
+"color": "#FFE9A8",
+"align": "start"
+},
+{
+"i": 6,
+"text": "yourshop.com",
+"box": [
+736,
+1088,
+400,
+40
+],
+"px": 40,
+"font": "Anek Latin",
+"color": "#FFFFFF",
+"align": "end"
+}
+],
+"fonts": [
+"Anek Bangla",
+"Anek Latin",
+"Hind Siliguri"
+],
+"colors": [
+"#FFE9A8",
+"#F4B322",
+"#DB8E05",
+"#3A1A08",
+"#6B3512",
+"#B3261E",
+"#FFFFFF"
+],
+"source": "original"
+},
+{
+"id": "product-02",
+"family": "product",
+"use": "beauty, skincare, premium product, new arrival",
+"w": 1080,
+"h": 1350,
+"ratio": "portrait",
+"lang": "en",
+"fidelity": "high",
+"photos": [],
+"baked_text": false,
+"images": [
+{
+"n": 0,
+"name": "Product",
+"kind": "cutout",
+"box": [
+555,
+440,
+310,
+693
+]
+}
+],
+"texts": [
+{
+"i": 0,
+"text": "LOGO",
+"box": [
+70,
+75,
+140,
+28
+],
+"px": 28,
+"font": "Anek Latin",
+"color": "#C7D59F",
+"align": "middle"
+},
+{
+"i": 1,
+"text": "Neem\nface\nwash",
+"box": [
+60,
+183,
+325,
+415
+],
+"px": 146,
+"font": "Big Shoulders Display",
+"color": "#C7D59F",
+"align": "start"
+},
+{
+"i": 2,
+"text": "Daily care for\noily, tired skin",
+"box": [
+60,
+633,
+290,
+83
+],
+"px": 36,
+"font": "Anek Latin",
+"color": "#F7E9EE",
+"align": "start"
+},
+{
+"i": 3,
+"text": "200 ml",
+"box": [
+84,
+1041,
+250,
+36
+],
+"px": 36,
+"font": "Anek Latin",
+"color": "#3C1733",
+"align": "start"
+},
+{
+"i": 4,
+"text": "Tk 480",
+"box": [
+84,
+1098,
+255,
+92
+],
+"px": 92,
+"font": "Big Shoulders Display",
+"color": "#3C1733",
+"align": "start"
+},
+{
+"i": 5,
+"text": "yourshop.com",
+"box": [
+60,
+1253,
+230,
+36
+],
+"px": 36,
+"font": "Anek Latin",
+"color": "#C7D59F",
+"align": "start"
+}
+],
+"fonts": [
+"Anek Latin",
+"Big Shoulders Display"
+],
+"colors": [
+"#3C1733",
+"#C7D59F",
+"#7E9B4A",
+"#5F7F36",
+"#F2A7B5",
+"#F9CCD4",
+"#F7E9EE"
+],
+"source": "original"
+},
+{
+"id": "food-01",
+"family": "food",
+"use": "tea stall, coffee, snacks, cafe",
+"w": 1200,
+"h": 1200,
+"ratio": "square",
+"lang": "bn",
+"fidelity": "high",
+"photos": [],
+"baked_text": false,
+"images": [
+{
+"n": 0,
+"name": "Tea glass",
+"kind": "cutout",
+"box": [
+674,
+440,
+420,
+600
+]
+}
+],
+"texts": [
+{
+"i": 0,
+"text": "LOGO",
+"box": [
+74,
+232,
+140,
+28
+],
+"px": 28,
+"font": "Anek Latin",
+"color": "#FFF4DC",
+"align": "middle"
+},
+{
+"i": 1,
+"text": "এক কাপ চা,",
+"box": [
+64,
+354,
+620,
+122
+],
+"px": 122,
+"font": "Anek Bangla",
+"color": "#FFF4DC",
+"align": "start"
+},
+{
+"i": 2,
+"text": "আধা ঘণ্টা",
+"box": [
+64,
+492,
+600,
+122
+],
+"px": 122,
+"font": "Anek Bangla",
+"color": "#FFC46B",
+"align": "start"
+},
+{
+"i": 3,
+"text": "আড্ডা",
+"box": [
+64,
+630,
+560,
+122
+],
+"px": 122,
+"font": "Anek Bangla",
+"color": "#FFF4DC",
+"align": "start"
+},
+{
+"i": 4,
+"text": "দুধ চা",
+"box": [
+92,
+853,
+230,
+56
+],
+"px": 56,
+"font": "Anek Bangla",
+"color": "#4A2412",
+"align": "start"
+},
+{
+"i": 5,
+"text": "২০৳",
+"box": [
+308,
+836,
+200,
+88
+],
+"px": 88,
+"font": "Anek Bangla",
+"color": "#C2410C",
+"align": "end"
+},
+{
+"i": 6,
+"text": "প্রতিদিন সকাল ৭টা থেকে রাত ১১টা",
+"box": [
+64,
+1086,
+1070,
+50
+],
+"px": 50,
+"font": "Anek Bangla",
+"color": "#FFF4DC",
+"align": "start"
+}
+],
+"fonts": [
+"Anek Bangla",
+"Anek Latin"
+],
+"colors": [
+"#0F6B62",
+"#FFF4DC",
+"#F28C28",
+"#4A2412",
+"#7B4222",
+"#FFC46B",
+"#C2410C"
+],
+"source": "original"
+},
+{
+"id": "cover-01",
+"family": "cover",
+"use": "Facebook cover, page banner, shop introduction",
+"w": 1640,
+"h": 624,
+"ratio": "cover",
+"lang": "bn",
+"fidelity": "high",
+"photos": [],
+"baked_text": false,
+"images": [],
+"texts": [
+{
+"i": 0,
+"text": "আপনার দোকান",
+"box": [
+430,
+208,
+780,
+128
+],
+"px": 128,
+"font": "Galada",
+"color": "#FFC21A",
+"align": "middle"
+},
+{
+"i": 1,
+"text": "শাড়ি, গয়না আর হাতের কাজ",
+"box": [
+440,
+346,
+760,
+48
+],
+"px": 48,
+"font": "Anek Bangla",
+"color": "#FFF7E3",
+"align": "middle"
+},
+{
+"i": 2,
+"text": "yourshop.com   01XXX-XXXXXX",
+"box": [
+450,
+423,
+740,
+34
+],
+"px": 34,
+"font": "Anek Bangla",
+"color": "#FFF7E3",
+"align": "middle"
+}
+],
+"fonts": [
+"Anek Bangla",
+"Galada"
+],
+"colors": [
+"#00695C",
+"#43A047",
+"#FFF7E3",
+"#7CB342",
+"#C2185B",
+"#FF8A80",
+"#FFC21A",
+"#FF7043",
+"#FFFFFF",
+"#F8BBD0"
+],
+"source": "original"
+},
+{
+"id": "admission-01",
+"family": "admission",
+"use": "admission, coaching, school, exam batch",
+"w": 1200,
+"h": 1200,
+"ratio": "square",
+"lang": "bn",
+"fidelity": "high",
+"photos": [],
+"baked_text": false,
+"images": [],
+"texts": [
+{
+"i": 0,
+"text": "LOGO",
+"box": [
+74,
+77,
+150,
+28
+],
+"px": 28,
+"font": "Anek Latin",
+"color": "#FFFFFF",
+"align": "middle"
+},
+{
+"i": 1,
+"text": "এসএসসি ২০২৮ ব্যাচ",
+"box": [
+92,
+401,
+510,
+54
+],
+"px": 54,
+"font": "Anek Bangla",
+"color": "#2A0D05",
+"align": "start"
+},
+{
+"i": 2,
+"text": "ভর্তি চলছে",
+"box": [
+56,
+541,
+1080,
+216
+],
+"px": 216,
+"font": "Anek Bangla",
+"color": "#FFFFFF",
+"align": "start"
+},
+{
+"i": 3,
+"text": "গণিত, পদার্থ, রসায়ন ও ইংরেজি",
+"box": [
+64,
+761,
+1070,
+54
+],
+"px": 54,
+"font": "Anek Bangla",
+"color": "#FFD23F",
+"align": "start"
+},
+{
+"i": 4,
+"text": "ক্লাস শুরু",
+"box": [
+88,
+894,
+300,
+38
+],
+"px": 38,
+"font": "Anek Bangla",
+"color": "#41607E",
+"align": "start"
+},
+{
+"i": 5,
+"text": "৫ জানুয়ারি",
+"box": [
+88,
+944,
+300,
+60
+],
+"px": 60,
+"font": "Anek Bangla",
+"color": "#0B3D6E",
+"align": "start"
+},
+{
+"i": 6,
+"text": "সময়",
+"box": [
+452,
+894,
+300,
+38
+],
+"px": 38,
+"font": "Anek Bangla",
+"color": "#41607E",
+"align": "start"
+},
+{
+"i": 7,
+"text": "বিকেল ৪টা",
+"box": [
+452,
+944,
+300,
+60
+],
+"px": 60,
+"font": "Anek Bangla",
+"color": "#0B3D6E",
+"align": "start"
+},
+{
+"i": 8,
+"text": "আসন",
+"box": [
+816,
+894,
+300,
+38
+],
+"px": 38,
+"font": "Anek Bangla",
+"color": "#41607E",
+"align": "start"
+},
+{
+"i": 9,
+"text": "৪০টি",
+"box": [
+816,
+944,
+300,
+60
+],
+"px": 60,
+"font": "Anek Bangla",
+"color": "#0B3D6E",
+"align": "start"
+},
+{
+"i": 10,
+"text": "01XXX-XXXXXX",
+"box": [
+64,
+1077,
+520,
+64
+],
+"px": 64,
+"font": "Anek Bangla",
+"color": "#FFFFFF",
+"align": "start"
+},
+{
+"i": 11,
+"text": "ঠিকানা লিখুন এখানে",
+"box": [
+616,
+1090,
+520,
+42
+],
+"px": 42,
+"font": "Anek Bangla",
+"color": "#FFFFFF",
+"align": "end"
+}
+],
+"fonts": [
+"Anek Bangla",
+"Anek Latin"
+],
+"colors": [
+"#0B3D6E",
+"#4D86BC",
+"#FFFFFF",
+"#FFD23F",
+"#FF7A59",
+"#2A0D05",
+"#41607E"
+],
+"source": "original"
+},
+{
+"id": "course-01",
+"family": "course",
+"use": "online course, live class, workshop, training schedule",
+"w": 1200,
+"h": 628,
+"ratio": "landscape",
+"lang": "bn",
+"fidelity": "high",
+"photos": [],
+"baked_text": false,
+"images": [],
+"texts": [
+{
+"i": 0,
+"text": "লাইভ ক্লাস",
+"box": [
+147,
+113,
+170,
+36
+],
+"px": 36,
+"font": "Anek Bangla",
+"color": "#FFFFFF",
+"align": "middle"
+},
+{
+"i": 1,
+"text": "গ্রাফিক ডিজাইন",
+"box": [
+96,
+182,
+715,
+100
+],
+"px": 100,
+"font": "Anek Bangla",
+"color": "#23282B",
+"align": "start"
+},
+{
+"i": 2,
+"text": "একদম শুরু থেকে, ৩ মাসে",
+"box": [
+96,
+291,
+700,
+46
+],
+"px": 46,
+"font": "Anek Bangla",
+"color": "#3E6B5B",
+"align": "start"
+},
+{
+"i": 3,
+"text": "শনি",
+"box": [
+100,
+397,
+84,
+34
+],
+"px": 34,
+"font": "Anek Bangla",
+"color": "#FFFFFF",
+"align": "middle"
+},
+{
+"i": 4,
+"text": "রবি",
+"box": [
+202,
+397,
+84,
+34
+],
+"px": 34,
+"font": "Anek Bangla",
+"color": "#7A8784",
+"align": "middle"
+},
+{
+"i": 5,
+"text": "সোম",
+"box": [
+304,
+397,
+84,
+34
+],
+"px": 34,
+"font": "Anek Bangla",
+"color": "#FFFFFF",
+"align": "middle"
+},
+{
+"i": 6,
+"text": "মঙ্গল",
+"box": [
+406,
+397,
+84,
+34
+],
+"px": 34,
+"font": "Anek Bangla",
+"color": "#7A8784",
+"align": "middle"
+},
+{
+"i": 7,
+"text": "বুধ",
+"box": [
+508,
+397,
+84,
+34
+],
+"px": 34,
+"font": "Anek Bangla",
+"color": "#FFFFFF",
+"align": "middle"
+},
+{
+"i": 8,
+"text": "বৃহঃ",
+"box": [
+610,
+397,
+84,
+34
+],
+"px": 34,
+"font": "Anek Bangla",
+"color": "#7A8784",
+"align": "middle"
+},
+{
+"i": 9,
+"text": "শুক্র",
+"box": [
+712,
+397,
+84,
+34
+],
+"px": 34,
+"font": "Anek Bangla",
+"color": "#7A8784",
+"align": "middle"
+},
+{
+"i": 10,
+"text": "রাত ৯টা থেকে ১০টা ৩০",
+"box": [
+96,
+486,
+700,
+42
+],
+"px": 42,
+"font": "Anek Bangla",
+"color": "#23282B",
+"align": "start"
+},
+{
+"i": 11,
+"text": "LOGO",
+"box": [
+922,
+108,
+150,
+28
+],
+"px": 28,
+"font": "Anek Latin",
+"color": "#23282B",
+"align": "middle"
+},
+{
+"i": 12,
+"text": "কোর্স ফি",
+"box": [
+866,
+194,
+260,
+40
+],
+"px": 40,
+"font": "Anek Bangla",
+"color": "#3E6B5B",
+"align": "middle"
+},
+{
+"i": 13,
+"text": "৩৫০০৳",
+"box": [
+844,
+283,
+280,
+66
+],
+"px": 66,
+"font": "Anek Bangla",
+"color": "#23282B",
+"align": "middle"
+},
+{
+"i": 14,
+"text": "শুরু ১০ ফেব্রুয়ারি",
+"box": [
+858,
+367,
+275,
+34
+],
+"px": 34,
+"font": "Anek Bangla",
+"color": "#23282B",
+"align": "middle"
+},
+{
+"i": 15,
+"text": "ভর্তি হোন",
+"box": [
+891,
+458,
+210,
+44
+],
+"px": 44,
+"font": "Anek Bangla",
+"color": "#FFFFFF",
+"align": "middle"
+}
+],
+"fonts": [
+"Anek Bangla",
+"Anek Latin"
+],
+"colors": [
+"#9FE0C5",
+"#FFFFFF",
+"#23282B",
+"#FF6F3C",
+"#3E6B5B",
+"#E6ECE9",
+"#7A8784"
+],
+"source": "original"
+},
+{
+"id": "hiring-01",
+"family": "hiring",
+"use": "hiring, job post, vacancy",
+"w": 1200,
+"h": 1200,
+"ratio": "square",
+"lang": "en",
+"fidelity": "high",
+"photos": [],
+"baked_text": false,
+"images": [],
+"texts": [
+{
+"i": 0,
+"text": "Reserved",
+"box": [
+751,
+422,
+182,
+42
+],
+"px": 42,
+"font": "Anek Latin",
+"color": "#16202B",
+"align": "middle"
+},
+{
+"i": 1,
+"text": "for you",
+"box": [
+762,
+471,
+170,
+36
+],
+"px": 36,
+"font": "Anek Latin",
+"color": "#16202B",
+"align": "middle"
+},
+{
+"i": 2,
+"text": "LOGO",
+"box": [
+74,
+77,
+150,
+28
+],
+"px": 28,
+"font": "Anek Latin",
+"color": "#16202B",
+"align": "middle"
+},
+{
+"i": 3,
+"text": "This\nseat is\nempty",
+"box": [
+64,
+162,
+520,
+482
+],
+"px": 172,
+"font": "Big Shoulders Display",
+"color": "#16202B",
+"align": "start"
+},
+{
+"i": 4,
+"text": "We are hiring",
+"box": [
+64,
+676,
+500,
+50
+],
+"px": 50,
+"font": "Anek Latin",
+"color": "#1D4E89",
+"align": "start"
+},
+{
+"i": 5,
+"text": "Sales executive\nGraphic designer",
+"box": [
+64,
+752,
+500,
+97
+],
+"px": 42,
+"font": "Anek Latin",
+"color": "#16202B",
+"align": "start"
+},
+{
+"i": 6,
+"text": "Send your CV by 30 June",
+"box": [
+64,
+978,
+520,
+42
+],
+"px": 42,
+"font": "Anek Latin",
+"color": "#FFFFFF",
+"align": "start"
+},
+{
+"i": 7,
+"text": "jobs@example.com",
+"box": [
+64,
+1065,
+510,
+56
+],
+"px": 56,
+"font": "Anek Latin",
+"color": "#EDB92E",
+"align": "start"
+}
+],
+"fonts": [
+"Anek Latin",
+"Big Shoulders Display"
+],
+"colors": [
+"#EDB92E",
+"#16202B",
+"#FFF3C4",
+"#123459",
+"#0D2743",
+"#1D4E89",
+"#2B66AC",
+"#FFFFFF"
+],
+"source": "original"
+},
+{
+"id": "quote-01",
+"family": "quote",
+"use": "quote, saying, daily thought, greeting",
+"w": 1080,
+"h": 1350,
+"ratio": "portrait",
+"lang": "bn",
+"fidelity": "high",
+"photos": [],
+"baked_text": false,
+"images": [],
+"texts": [
+{
+"i": 0,
+"text": "কাজ ছোট হোক,\nযত্নটা বড় হোক।",
+"box": [
+160,
+634,
+760,
+259
+],
+"px": 108,
+"font": "Tiro Bangla",
+"color": "#2B2320",
+"align": "middle"
+},
+{
+"i": 1,
+"text": "আপনার নাম",
+"box": [
+190,
+1002,
+700,
+48
+],
+"px": 48,
+"font": "Anek Bangla",
+"color": "#B5202E",
+"align": "middle"
+},
+{
+"i": 2,
+"text": "yourpage",
+"box": [
+240,
+1103,
+600,
+34
+],
+"px": 34,
+"font": "Anek Latin",
+"color": "#2B2320",
+"align": "middle"
+}
+],
+"fonts": [
+"Anek Bangla",
+"Anek Latin",
+"Tiro Bangla"
+],
+"colors": [
+"#DCCFB6",
+"#F6EFE2",
+"#B5202E",
+"#1C4E80",
+"#2B2320"
+],
+"source": "original"
+},
+{
+"id": "notice-01",
+"family": "notice",
+"use": "shop closed, holiday notice, office hours, announcement",
+"w": 1200,
+"h": 1200,
+"ratio": "square",
+"lang": "bn",
+"fidelity": "high",
+"photos": [],
+"baked_text": false,
+"images": [],
+"texts": [
+{
+"i": 0,
+"text": "আজ দোকান বন্ধ",
+"box": [
+160,
+306,
+880,
+118
+],
+"px": 118,
+"font": "Anek Bangla",
+"color": "#FFFFFF",
+"align": "middle"
+},
+{
+"i": 1,
+"text": "সাপ্তাহিক ছুটির কারণে",
+"box": [
+170,
+511,
+860,
+56
+],
+"px": 56,
+"font": "Anek Bangla",
+"color": "#1E2A32",
+"align": "middle"
+},
+{
+"i": 2,
+"text": "শুক্রবার, ১২ জুন",
+"box": [
+170,
+592,
+860,
+88
+],
+"px": 88,
+"font": "Anek Bangla",
+"color": "#1E2A32",
+"align": "middle"
+},
+{
+"i": 3,
+"text": "আবার খুলব শনিবার সকাল ৯টায়",
+"box": [
+190,
+747,
+820,
+56
+],
+"px": 56,
+"font": "Anek Bangla",
+"color": "#1E2A32",
+"align": "middle"
+},
+{
+"i": 4,
+"text": "জরুরি প্রয়োজনে 01XXX-XXXXXX",
+"box": [
+170,
+871,
+860,
+44
+],
+"px": 44,
+"font": "Anek Bangla",
+"color": "#1E2A32",
+"align": "middle"
+},
+{
+"i": 5,
+"text": "LOGO",
+"box": [
+525,
+1011,
+150,
+28
+],
+"px": 28,
+"font": "Anek Latin",
+"color": "#FFFFFF",
+"align": "middle"
+}
+],
+"fonts": [
+"Anek Bangla",
+"Anek Latin"
+],
+"colors": [
+"#5E8FA3",
+"#3F7084",
+"#274D5D",
+"#16303B",
+"#06141A",
+"#1B3038",
+"#C9A24B",
+"#E9DFC6",
+"#FFFDF6",
+"#C62828",
+"#7A1414",
+"#FFFFFF"
+],
+"source": "original"
+},
+{
+"id": "eid-01",
+"family": "eid",
+"use": "Eid, Ramadan greeting",
+"w": 1200,
+"h": 1200,
+"ratio": "square",
+"lang": "bn",
+"fidelity": "high",
+"photos": [],
+"baked_text": false,
+"images": [],
+"texts": [
+{
+"i": 0,
+"text": "ঈদ মোবারক",
+"box": [
+200,
+666,
+800,
+168
+],
+"px": 168,
+"font": "Galada",
+"color": "#FFD98A",
+"align": "middle"
+},
+{
+"i": 1,
+"text": "আপনার ও পরিবারের সবার জন্য\nআনন্দময় ঈদের শুভেচ্ছা",
+"box": [
+210,
+862,
+780,
+113
+],
+"px": 48,
+"font": "Anek Bangla",
+"color": "#FFF6E0",
+"align": "middle"
+},
+{
+"i": 2,
+"text": "LOGO",
+"box": [
+525,
+1067,
+150,
+28
+],
+"px": 28,
+"font": "Anek Latin",
+"color": "#FFF6E0",
+"align": "middle"
+}
+],
+"fonts": [
+"Anek Bangla",
+"Anek Latin",
+"Galada"
+],
+"colors": [
+"#2C7A93",
+"#0A2A3F",
+"#E9DCC0",
+"#13506B",
+"#C99A3B",
+"#FFF6E0",
+"#FFD98A"
+],
+"source": "original"
+},
+{
+"id": "boishakh-01",
+"family": "boishakh",
+"use": "Pohela Boishakh, Bangla new year, fair, festival",
+"w": 1200,
+"h": 1200,
+"ratio": "square",
+"lang": "bn",
+"fidelity": "high",
+"photos": [],
+"baked_text": false,
+"images": [],
+"texts": [
+{
+"i": 0,
+"text": "শুভ নববর্ষ",
+"box": [
+230,
+419,
+740,
+176
+],
+"px": 176,
+"font": "Galada",
+"color": "#FFFAF0",
+"align": "middle"
+},
+{
+"i": 1,
+"text": "১৪৩৪",
+"box": [
+320,
+596,
+560,
+150
+],
+"px": 150,
+"font": "Anek Bangla",
+"color": "#FFC83D",
+"align": "middle"
+},
+{
+"i": 2,
+"text": "নতুন বছর কাটুক আনন্দে",
+"box": [
+290,
+762,
+620,
+48
+],
+"px": 48,
+"font": "Anek Bangla",
+"color": "#FFFAF0",
+"align": "middle"
+},
+{
+"i": 3,
+"text": "LOGO",
+"box": [
+525,
+867,
+150,
+28
+],
+"px": 28,
+"font": "Anek Latin",
+"color": "#FFFAF0",
+"align": "middle"
+}
+],
+"fonts": [
+"Anek Bangla",
+"Anek Latin",
+"Galada"
+],
+"colors": [
+"#C8161D",
+"#FFFAF0",
+"#FFC83D",
+"#7E0B10"
+],
+"source": "original"
+},
+{
+"id": "victory-01",
+"family": "victory",
+"use": "16 December, 26 March, national day",
+"w": 1080,
+"h": 1350,
+"ratio": "portrait",
+"lang": "bn",
+"fidelity": "high",
+"photos": [],
+"baked_text": false,
+"images": [],
+"texts": [
+{
+"i": 0,
+"text": "মহান বিজয় দিবস",
+"box": [
+50,
+1050,
+980,
+118
+],
+"px": 118,
+"font": "Anek Bangla",
+"color": "#FFFFFF",
+"align": "middle"
+},
+{
+"i": 1,
+"text": "১৬ ডিসেম্বর",
+"box": [
+240,
+1171,
+600,
+56
+],
+"px": 56,
+"font": "Anek Bangla",
+"color": "#FFC9CF",
+"align": "middle"
+},
+{
+"i": 2,
+"text": "LOGO",
+"box": [
+465,
+1273,
+150,
+28
+],
+"px": 28,
+"font": "Anek Latin",
+"color": "#FFFFFF",
+"align": "middle"
+}
+],
+"fonts": [
+"Anek Bangla",
+"Anek Latin"
+],
+"colors": [
+"#006A4E",
+"#F42A41",
+"#00432F",
+"#68A28E",
+"#8FBBAB",
+"#B7D3C8",
+"#DDEBE5",
+"#FFFFFF",
+"#FFC9CF"
+],
+"source": "original"
+},
+{
+"id": "thumb-01",
+"family": "thumb",
+"use": "YouTube thumbnail, one speaker, tips video",
+"w": 1280,
+"h": 720,
+"ratio": "landscape",
+"lang": "bn",
+"fidelity": "high",
+"photos": [],
+"baked_text": false,
+"images": [
+{
+"n": 0,
+"name": "Speaker",
+"kind": "cutout",
+"box": [
+650,
+-10,
+584,
+730
+]
+}
+],
+"texts": [
+{
+"i": 0,
+"text": "এই ভুলটা",
+"box": [
+48,
+119,
+555,
+116
+],
+"px": 116,
+"font": "Anek Bangla",
+"color": "#FFFFFF",
+"align": "start"
+},
+{
+"i": 1,
+"text": "আর নয়!",
+"box": [
+48,
+292,
+600,
+140
+],
+"px": 140,
+"font": "Anek Bangla",
+"color": "#101820",
+"align": "start"
+},
+{
+"i": 2,
+"text": "৩টি সমাধান",
+"box": [
+48,
+511,
+510,
+96
+],
+"px": 96,
+"font": "Anek Bangla",
+"color": "#FFFFFF",
+"align": "start"
+}
+],
+"fonts": [
+"Anek Bangla"
+],
+"colors": [
+"#0B6E8F",
+"#0F86AD",
+"#FFE11A",
+"#101820",
+"#E3172A",
+"#FFFFFF"
+],
+"source": "original"
+},
+{
+"id": "thumb-02",
+"family": "thumb",
+"use": "YouTube thumbnail, comparison, versus, review",
+"w": 1280,
+"h": 720,
+"ratio": "landscape",
+"lang": "en",
+"fidelity": "high",
+"photos": [],
+"baked_text": false,
+"images": [
+{
+"n": 0,
+"name": "Left item",
+"kind": "cutout",
+"box": [
+150,
+120,
+284,
+540
+]
+},
+{
+"n": 1,
+"name": "Right item",
+"kind": "cutout",
+"box": [
+850,
+120,
+284,
+540
+]
+}
+],
+"texts": [
+{
+"i": 0,
+"text": "VS",
+"box": [
+550,
+296,
+180,
+140
+],
+"px": 140,
+"font": "Big Shoulders Display",
+"color": "#FFFFFF",
+"align": "middle"
+},
+{
+"i": 1,
+"text": "Tk 15,000",
+"box": [
+40,
+579,
+390,
+86
+],
+"px": 86,
+"font": "Big Shoulders Display",
+"color": "#FFFFFF",
+"align": "start"
+},
+{
+"i": 2,
+"text": "Tk 25,000",
+"box": [
+855,
+579,
+385,
+86
+],
+"px": 86,
+"font": "Big Shoulders Display",
+"color": "#0B0B0D",
+"align": "end"
+}
+],
+"fonts": [
+"Big Shoulders Display"
+],
+"colors": [
+"#12355B",
+"#FF5A1F",
+"#0B0B0D",
+"#FFFFFF"
+],
+"source": "original"
+},
+{
+"id": "story-01",
+"family": "story",
+"use": "story or reel cover, delivery, local service area",
+"w": 1080,
+"h": 1920,
+"ratio": "portrait",
+"lang": "bn",
+"fidelity": "high",
+"photos": [],
+"baked_text": false,
+"images": [],
+"texts": [
+{
+"i": 0,
+"text": "LOGO",
+"box": [
+465,
+287,
+150,
+28
+],
+"px": 28,
+"font": "Anek Latin",
+"color": "#FFFFFF",
+"align": "middle"
+},
+{
+"i": 1,
+"text": "৩০ মিনিটে",
+"box": [
+60,
+378,
+960,
+168
+],
+"px": 168,
+"font": "Anek Bangla",
+"color": "#FFC400",
+"align": "middle"
+},
+{
+"i": 2,
+"text": "আপনার দরজায়",
+"box": [
+60,
+551,
+960,
+104
+],
+"px": 104,
+"font": "Anek Bangla",
+"color": "#FFFFFF",
+"align": "middle"
+},
+{
+"i": 3,
+"text": "মিরপুর, উত্তরা ও ধানমন্ডি",
+"box": [
+100,
+1421,
+880,
+50
+],
+"px": 50,
+"font": "Anek Bangla",
+"color": "#FFFFFF",
+"align": "middle"
+},
+{
+"i": 4,
+"text": "01XXX-XXXXXX",
+"box": [
+100,
+1488,
+880,
+66
+],
+"px": 66,
+"font": "Anek Bangla",
+"color": "#FFC400",
+"align": "middle"
+}
+],
+"fonts": [
+"Anek Bangla",
+"Anek Latin"
+],
+"colors": [
+"#17324D",
+"#CFE3C4",
+"#8CC7E8",
+"#A9BF9E",
+"#FFFFFF",
+"#E7D7E8",
+"#F4E3C3",
+"#BBD6A8",
+"#F0C9A8",
+"#E4322B",
+"#FFC400"
+],
+"source": "original"
+}
+]

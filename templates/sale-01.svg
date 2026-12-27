@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+<title>sale-01</title>
+<defs>
+<pattern id="gm" width="150" height="150" patternUnits="userSpaceOnUse"><rect width="150" height="150" fill="#C4202F"/><path d="M0 0H52V150H0Z" fill="#FBF4E6" opacity=".82"/><path d="M0 0H150V52H0Z" fill="#FBF4E6" opacity=".5"/><path d="M0 0H52V52H0Z" fill="#FBF4E6"/><path d="M96 0V150M106 0V150" stroke="#0F5B46" stroke-width="5"/><path d="M0 96H150M0 106H150" stroke="#0F5B46" stroke-width="5"/><path d="M26 0V150M0 26H150" stroke="#C4202F" stroke-width="4"/></pattern>
+<pattern id="wv" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 1.5H6M0 4.5H6" stroke="#000" stroke-opacity=".10"/><path d="M1.5 0V6M4.5 0V6" stroke="#fff" stroke-opacity=".12"/></pattern>
+<filter id="sh" x="-10%" y="-10%" width="120%" height="125%"><feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#3A0610" flood-opacity=".45"/></filter>
+</defs>
+<g data-name="Gamcha"><rect width="1200" height="1200" fill="url(#gm)"/><rect width="1200" height="1200" fill="url(#wv)"/></g>
+<g data-name="Label"><rect x="150" y="170" width="900" height="860" rx="10" fill="#FBF4E6" filter="url(#sh)"/><rect x="176" y="196" width="848" height="808" rx="4" fill="none" stroke="#C4202F" stroke-width="5" stroke-dasharray="22 13" stroke-linecap="round"/></g>
+<g data-name="Logo"><rect x="515" y="226" width="170" height="56" rx="6" fill="none" stroke="#0F5B46" stroke-width="2.5" stroke-dasharray="9 7"/></g>
+<text class="t" data-i="0" data-bw="150" data-bh="28" xml:space="preserve" transform="matrix(1.0 0.0 -0.0 1.0 600.0 264.0)" text-anchor="middle" fill="#0F5B46" font-family="'Anek Latin'" font-weight="600" font-size="28"><tspan x="0" y="0.0">LOGO</tspan></text>
+<text class="t" data-i="1" data-bw="780" data-bh="64" xml:space="preserve" transform="matrix(1.0 0.0 -0.0 1.0 600 382)" text-anchor="middle" fill="#0F5B46" font-family="'Anek Bangla'" font-weight="600" font-size="64"><tspan x="0" y="0.0">শুধু এই সপ্তাহে</tspan></text>
+<text class="t" data-i="2" data-bw="800" data-bh="360" xml:space="preserve" transform="matrix(1.0 0.0 -0.0 1.0 600 690)" text-anchor="middle" fill="#C4202F" font-family="'Anek Bangla'" font-weight="800" font-size="360"><tspan x="0" y="0.0">৪০%</tspan></text>
+<text class="t" data-i="3" data-bw="790" data-bh="60" xml:space="preserve" transform="matrix(1.0 0.0 -0.0 1.0 600 800)" text-anchor="middle" fill="#2A1512" font-family="'Anek Bangla'" font-weight="700" font-size="60"><tspan x="0" y="0.0">ছাড়, সব পাঞ্জাবি ও শাড়িতে</tspan></text>
+<g data-name="Strip"><rect x="150" y="862" width="900" height="100" fill="#0F5B46"/></g>
+<text class="t" data-i="4" data-bw="820" data-bh="46" xml:space="preserve" transform="matrix(1.0 0.0 -0.0 1.0 600 930)" text-anchor="middle" fill="#FBF4E6" font-family="'Anek Bangla'" font-weight="600" font-size="46"><tspan x="0" y="0.0">অর্ডার করুন: 01XXX-XXXXXX</tspan></text>
+</svg>

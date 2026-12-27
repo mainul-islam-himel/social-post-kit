@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1350" width="1080" height="1350">
+<title>victory-01</title>
+<defs>
+
+</defs>
+<rect data-name="Ground" width="1080" height="1350" fill="#006A4E"/><circle data-name="Red sun" cx="540" cy="560" r="330" fill="#F42A41"/>
+<g data-name="Inner shade"><path d="M540 420L440 1010H640Z" fill="#00432F"/></g>
+<g data-name="Rising planes"><path d="M540 548L222 1010H298L540 722L782 1010H858Z" fill="#68A28E"/><path d="M540 456L284 1010H354L540 624L726 1010H796Z" fill="#8FBBAB"/><path d="M540 364L346 1010H410L540 526L670 1010H734Z" fill="#B7D3C8"/><path d="M540 272L408 1010H466L540 428L614 1010H672Z" fill="#DDEBE5"/><path d="M540 180L470 1010H522L540 330L558 1010H610Z" fill="#FFFFFF"/></g>
+<g data-name="Birds" fill="#FFFFFF"><path transform="translate(250 250) scale(0.9)" d="M0 0C-20 -26 -52 -30 -74 -18C-48 -16 -26 -4 -8 18C-4 26 6 26 10 18C22 -8 46 -24 78 -26C50 -40 18 -28 0 0Z"/><path transform="translate(340 170) scale(0.6)" d="M0 0C-20 -26 -52 -30 -74 -18C-48 -16 -26 -4 -8 18C-4 26 6 26 10 18C22 -8 46 -24 78 -26C50 -40 18 -28 0 0Z"/><path transform="translate(850 230) scale(0.8)" d="M0 0C-20 -26 -52 -30 -74 -18C-48 -16 -26 -4 -8 18C-4 26 6 26 10 18C22 -8 46 -24 78 -26C50 -40 18 -28 0 0Z"/><path transform="translate(770 150) scale(0.5)" d="M0 0C-20 -26 -52 -30 -74 -18C-48 -16 -26 -4 -8 18C-4 26 6 26 10 18C22 -8 46 -24 78 -26C50 -40 18 -28 0 0Z"/></g>
+<g data-name="Ground band"><rect y="1010" width="1080" height="340" fill="#00432F"/><rect y="1010" width="1080" height="12" fill="#F42A41"/></g>
+<text class="t" data-i="0" data-bw="980" data-bh="118" xml:space="preserve" transform="matrix(1.0 0.0 -0.0 1.0 540 1144)" text-anchor="middle" fill="#FFFFFF" font-family="'Anek Bangla'" font-weight="800" font-size="118"><tspan x="0" y="0.0">মহান বিজয় দিবস</tspan></text>
+<text class="t" data-i="1" data-bw="600" data-bh="56" xml:space="preserve" transform="matrix(1.0 0.0 -0.0 1.0 540 1216)" text-anchor="middle" fill="#FFC9CF" font-family="'Anek Bangla'" font-weight="600" font-size="56"><tspan x="0" y="0.0">১৬ ডিসেম্বর</tspan></text>
+<g data-name="Logo"><rect x="455" y="1258" width="170" height="54" rx="6" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-dasharray="9 7"/></g>
+<text class="t" data-i="2" data-bw="150" data-bh="28" xml:space="preserve" transform="matrix(1.0 0.0 -0.0 1.0 540.0 1295.0)" text-anchor="middle" fill="#FFFFFF" font-family="'Anek Latin'" font-weight="600" font-size="28"><tspan x="0" y="0.0">LOGO</tspan></text>
+</svg>
